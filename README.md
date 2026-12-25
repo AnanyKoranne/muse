@@ -4,7 +4,7 @@ A Windows app that opens when your music starts and draws it as a working machin
 
 ![Muse drawing a song as a record player](img/muse.jpg)
 
-**[Download for Windows](https://github.com/AnanyKoranne/muse/releases/latest/download/Muse-Setup.exe)** (106 MB, 64-bit Windows 10 or later)
+**[Download for Windows](https://github.com/AnanyKoranne/muse/releases/latest/download/Muse-Setup-6.0.0.exe)** (106 MB, 64-bit Windows 10 or later)
 
 You can also [try it in your browser](https://ananykoranne.vercel.app/#muse).
 
